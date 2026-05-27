@@ -1,34 +1,12 @@
 # Dependencies
 node_modules/
-web/.next/
-web/out/
-extension/dist/
+.next/
+out/
 
-# Python
-server/.venv/
-server/__pycache__/
-server/**/__pycache__/
-*.py[cod]
-*.egg-info/
-
-# Models (downloaded locally)
-server/models/
-
-# Env
+# Env (never commit secrets)
 .env
 .env.local
-web/.env.local
-
-# Brand font binaries (add via scripts/setup-brand-font.sh)
-web/public/fonts/*.woff
-web/public/fonts/*.woff2
-web/public/fonts/*.otf
-web/public/fonts/*.ttf
-extension/public/fonts/*.woff
-extension/public/fonts/*.woff2
-extension/public/fonts/*.otf
-extension/public/fonts/*.ttf
-brand-fonts/incoming/*
+.env*.local
 
 # OS / IDE
 .DS_Store
